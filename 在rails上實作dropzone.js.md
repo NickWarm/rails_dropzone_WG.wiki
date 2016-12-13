@@ -374,6 +374,8 @@ maxfilesexceeded: function(file) {
 
 >PS：原始dropzone預設你可一次上傳多個檔案
 
+<br>
+
 # 顯示上傳後的圖片
 
 若要使用`image_tag`看到上傳的圖片，要記得用`to_s`轉成string
