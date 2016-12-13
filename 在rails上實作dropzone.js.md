@@ -118,9 +118,11 @@ PS：上傳的view如下所示
 </div>
 ```
 
-檔案大小，這範例是設為2MB([Dropzone.js - Configuration - maxFilesize](http://www.dropzonejs.com/#config-maxFilesize))，並加入刪除連結([addRemoveLinks](http://www.dropzonejs.com/#config-addRemoveLinks))，由於我們要透過rails的controller寫入database，所以我們要先在uploads controller建`create action`與`strong parameter`
+這範例是設為上傳檔案最大2MB([maxFilesize](http://www.dropzonejs.com/#config-maxFilesize))，並加入刪除連結([addRemoveLinks](http://www.dropzonejs.com/#config-addRemoveLinks))。
 
-`uploads controller`
+由於我們要透過rails的controller寫入database，所以我們要先在uploads controller建`create action`與`strong parameter`
+
+[rails_dropzone/app/controllers/uploads_controller.rb](https://github.com/edomaru/rails_dropzone/blob/master/app/controllers/uploads_controller.rb)
 
 ```rb
 def create
