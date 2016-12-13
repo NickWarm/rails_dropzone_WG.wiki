@@ -1,6 +1,6 @@
 # 專案出處
 
-我是臨摹這個專案
+為了要實作AJAX上傳檔案，我臨摹了這個專案
 - [Part1：Ruby on Rails Ajax Files Upload with Dropzone - Upload, Drag and drop files](https://www.youtube.com/watch?v=ic4MeDEfT08)
 - [Part2：Ruby on Rails Ajax Files Upload with Dropzone - List and delete file on server](https://www.youtube.com/watch?v=PupYpBKOieA)
   - 除了paperclip外，也用了這個Gem：[dropzonejs-rails](https://github.com/ncuesta/dropzonejs-rails)
