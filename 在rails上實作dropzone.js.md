@@ -1,8 +1,8 @@
 # 在rails上實作dropzone.js
 
 我是臨摹這個專案
-- [Part1：Ruby on Rails Ajax Files Upload with Dropzone - Upload, Drag and drop files - YouTube](https://www.youtube.com/watch?v=ic4MeDEfT08)
-- [Part2：Ruby on Rails Ajax Files Upload with Dropzone - List and delete file on server - YouTube](https://www.youtube.com/watch?v=PupYpBKOieA)
+- [Part1：Ruby on Rails Ajax Files Upload with Dropzone - Upload, Drag and drop files](https://www.youtube.com/watch?v=ic4MeDEfT08)
+- [Part2：Ruby on Rails Ajax Files Upload with Dropzone - List and delete file on server](https://www.youtube.com/watch?v=PupYpBKOieA)
   - 除了paperclip外，也用了這個Gem：[dropzonejs-rails](https://github.com/ncuesta/dropzonejs-rails)
     - 看了該Gem的README，發現他是改編自[Dropzone.js](http://www.dropzonejs.com)
       - 必須要搭配這個API看，才看得懂他寫的code在幹麻
