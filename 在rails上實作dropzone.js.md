@@ -1,4 +1,4 @@
-# 在rails上實作dropzone.js
+# 專案出處
 
 我是臨摹這個專案
 - [Part1：Ruby on Rails Ajax Files Upload with Dropzone - Upload, Drag and drop files](https://www.youtube.com/watch?v=ic4MeDEfT08)
