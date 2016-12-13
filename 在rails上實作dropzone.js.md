@@ -11,6 +11,8 @@
 
 >PS：跟朋友討論到，也可以用[jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload)實作
 
+<br>
+
 # 上傳圖片的頁面
 
 [rails_dropzone/app/views/uploads/index.html.erb](https://github.com/edomaru/rails_dropzone/blob/master/app/views/uploads/index.html.erb)
@@ -46,6 +48,8 @@
 </div>
 ```
 
+<br>
+
 # 解構js code
 
 [rails_dropzone/app/assets/javascripts/uploads.js.erb](https://github.com/edomaru/rails_dropzone/blob/master/app/assets/javascripts/uploads.js.erb)
@@ -60,8 +64,9 @@ $(function () {
 ```
 - [Dropzone.js - Tips](http://www.dropzonejs.com/#tips)，搜尋「Dropzone.autoDiscover」
 
+<br>
 
-# 檔案上傳成功：success Event
+## 檔案上傳成功：success Event
 
 ```js
 $(function () {
@@ -180,7 +185,7 @@ success: function(file, response) {
 ![](https://github.com/NickWarm/rails_dropzone_WG/blob/master/wiki/img/upload_success.png)
 
 
-# 刪除檔案：removedfile Event
+## 刪除檔案：removedfile Event
 
 AJAX刪除檔案，同時砍掉database裡的檔案
 
@@ -230,7 +235,7 @@ end
 
 ![](https://github.com/NickWarm/rails_dropzone_WG/blob/master/wiki/img/delete_data.png)
 
-# 初始狀態：init Event
+## 初始狀態：init Event
 
 網頁初始化時，我們需要查看已經存在的檔案
 
@@ -254,10 +259,10 @@ init: function() {
 }
 ```
 
-## 最初的困惑：路由
+### 如何撈url
 
 ```js
-$.ger("<%= Rails.application.routes.url_helpers.list_uploads_path %>", function(data){
+$.get("<%= Rails.application.routes.url_helpers.list_uploads_path %>", function(data){
 
   });
 ```
@@ -308,7 +313,7 @@ end
 - [ruby on rails - Return url from paperclip to json - Stack Overflow](http://stackoverflow.com/questions/20440643/return-url-from-paperclip-to-json)
 - [ruby on rails - How can I get url for paperclip image in to_json - Stack Overflow](http://stackoverflow.com/questions/5588185/how-can-i-get-url-for-paperclip-image-in-to-json)
 
-## 取得database已存在的圖片
+### 取得database已存在的圖片
 
 開始之前推薦先閱讀這篇
 - [dropzone wiki - How to show files already stored on server](https://github.com/enyo/dropzone/wiki/FAQ#how-to-show-files-already-stored-on-server)
