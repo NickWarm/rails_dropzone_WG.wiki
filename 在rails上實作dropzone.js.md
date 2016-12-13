@@ -355,6 +355,8 @@ init: function() {
 - [dropzone/dist/dropzone.js](https://github.com/enyo/dropzone/blob/master/dist/dropzone.js)，第271行，搜尋「\_removeLink」
 - 因為先看到這篇才注意到的：[javascript - Download uploaded file with DropzoneJs - Stack Overflow](http://stackoverflow.com/a/21187634)
 
+<br>
+
 # 只想上傳一張圖片
 
 我的情境：只想上傳一張圖片，上傳第二張圖片時，砍掉前一張上傳的圖片
